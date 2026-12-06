@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-semver-vuln-matcher",
+  "version": "1.0.0",
+  "description": "Evaluates whether an installed package version falls inside a CVE vulnerable range.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
